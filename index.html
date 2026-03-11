@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KHAIPN – Full-Stack Developer Portfolio</title>
-  <meta name="description" content="Personal portfolio of KHAIPN – a Full-Stack Developer specializing in React, Next.js, and scalable backend systems." />
+  <title>Phan Ngoc Khai – PHP Developer Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Phan Ngoc Khai – PHP Developer specializing in Laravel, WordPress, AWS, and scalable backend systems." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="index.css" />
 </head>
+
 <body>
 
   <!-- ============ HEADER ============ -->
@@ -22,7 +26,18 @@
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-      <a href="#contact" class="btn btn-primary" id="hireMeBtn">Hire Me</a>
+      <div class="nav-actions">
+        <a href="SE CV.pdf" target="_blank" rel="noopener" class="btn btn-cv" id="viewCvNavBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+            <line x1="16" y1="17" x2="8" y2="17" />
+          </svg>
+          View CV
+        </a>
+        <a href="#contact" class="btn btn-primary" id="hireMeBtn">Hire Me</a>
+      </div>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
@@ -44,33 +59,36 @@
         </div>
         <h1 class="hero-title">
           Hi, I'm <span class="text-accent">Khai</span> —<br />
-          I Build Modern<br />Web Apps
+          I Build Scalable<br />Web Solutions
         </h1>
         <p class="hero-sub">
-          Full-stack Developer specializing in React, Next.js,<br />
-          and scalable backend systems.
+          PHP Developer specializing in Laravel, WordPress &amp; AWS.<br />
+          Passionate about backend systems, DevOps, and AI integration.
         </p>
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary btn-large" id="viewWorkBtn">
             <span>View My Work</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14" />
+              <path d="M12 5l7 7-7 7" />
+            </svg>
           </a>
           <a href="#contact" class="btn btn-outline btn-large" id="contactHeroBtn">Contact Me</a>
         </div>
         <div class="hero-stats">
           <div class="hero-stat">
-            <span class="stat-num">3+</span>
+            <span class="stat-num">2+</span>
             <span class="stat-label">Years Exp.</span>
           </div>
           <div class="hero-stat-divider"></div>
           <div class="hero-stat">
-            <span class="stat-num">20+</span>
+            <span class="stat-num">3+</span>
             <span class="stat-label">Projects</span>
           </div>
           <div class="hero-stat-divider"></div>
           <div class="hero-stat">
-            <span class="stat-num">10+</span>
-            <span class="stat-label">Clients</span>
+            <span class="stat-num">705</span>
+            <span class="stat-label">TOEIC</span>
           </div>
         </div>
       </div>
@@ -80,43 +98,45 @@
             <div class="dev-avatar">
               <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
                 <!-- Monitor -->
-                <rect x="30" y="110" width="140" height="90" rx="8" fill="#1789FC" stroke="#000" stroke-width="3"/>
-                <rect x="40" y="120" width="120" height="65" rx="4" fill="#0a0a0a"/>
-                <!-- Screen content - code lines -->
-                <rect x="48" y="130" width="40" height="4" rx="2" fill="#1789FC" opacity="0.9"/>
-                <rect x="48" y="140" width="60" height="4" rx="2" fill="#fff" opacity="0.5"/>
-                <rect x="55" y="150" width="45" height="4" rx="2" fill="#4ade80" opacity="0.8"/>
-                <rect x="55" y="160" width="35" height="4" rx="2" fill="#fbbf24" opacity="0.8"/>
-                <rect x="48" y="170" width="50" height="4" rx="2" fill="#fff" opacity="0.5"/>
+                <rect x="30" y="110" width="140" height="90" rx="8" fill="#1789FC" stroke="#000" stroke-width="3" />
+                <rect x="40" y="120" width="120" height="65" rx="4" fill="#0a0a0a" />
+                <!-- Screen content - PHP/Laravel code -->
+                <rect x="48" y="130" width="20" height="4" rx="2" fill="#a78bfa" opacity="0.9" />
+                <rect x="72" y="130" width="30" height="4" rx="2" fill="#fff" opacity="0.6" />
+                <rect x="55" y="140" width="55" height="4" rx="2" fill="#4ade80" opacity="0.8" />
+                <rect x="55" y="150" width="40" height="4" rx="2" fill="#fbbf24" opacity="0.8" />
+                <rect x="48" y="160" width="65" height="4" rx="2" fill="#f87171" opacity="0.7" />
+                <rect x="55" y="170" width="35" height="4" rx="2" fill="#fff" opacity="0.5" />
                 <!-- Stand -->
-                <rect x="88" y="200" width="24" height="12" rx="2" fill="#1789FC" stroke="#000" stroke-width="2"/>
-                <rect x="75" y="210" width="50" height="6" rx="3" fill="#000"/>
+                <rect x="88" y="200" width="24" height="12" rx="2" fill="#1789FC" stroke="#000" stroke-width="2" />
+                <rect x="75" y="210" width="50" height="6" rx="3" fill="#000" />
                 <!-- Character body -->
-                <circle cx="100" cy="75" r="35" fill="#FBBF24" stroke="#000" stroke-width="3"/>
+                <circle cx="100" cy="75" r="35" fill="#FBBF24" stroke="#000" stroke-width="3" />
                 <!-- Face -->
-                <circle cx="90" cy="70" r="4" fill="#000"/>
-                <circle cx="110" cy="70" r="4" fill="#000"/>
-                <path d="M88 85 Q100 95 112 85" stroke="#000" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <circle cx="90" cy="70" r="4" fill="#000" />
+                <circle cx="110" cy="70" r="4" fill="#000" />
+                <path d="M88 85 Q100 95 112 85" stroke="#000" stroke-width="2.5" fill="none" stroke-linecap="round" />
                 <!-- Hair -->
-                <path d="M65 65 Q70 40 100 38 Q130 36 135 60" fill="#0a0a0a" stroke="#000" stroke-width="2"/>
+                <path d="M65 65 Q70 40 100 38 Q130 36 135 60" fill="#0a0a0a" stroke="#000" stroke-width="2" />
                 <!-- Body -->
-                <rect x="75" y="108" width="50" height="10" rx="5" fill="#1789FC" stroke="#000" stroke-width="2"/>
-                <!-- Left arm -->
-                <path d="M75 115 Q55 120 50 105" stroke="#FBBF24" stroke-width="10" fill="none" stroke-linecap="round"/>
-                <!-- Right arm -->
-                <path d="M125 115 Q145 120 150 105" stroke="#FBBF24" stroke-width="10" fill="none" stroke-linecap="round"/>
+                <rect x="75" y="108" width="50" height="10" rx="5" fill="#1789FC" stroke="#000" stroke-width="2" />
+                <!-- Arms -->
+                <path d="M75 115 Q55 120 50 105" stroke="#FBBF24" stroke-width="10" fill="none"
+                  stroke-linecap="round" />
+                <path d="M125 115 Q145 120 150 105" stroke="#FBBF24" stroke-width="10" fill="none"
+                  stroke-linecap="round" />
               </svg>
             </div>
           </div>
           <!-- Floating badges -->
           <div class="float-badge float-badge-1">
-            <span>⚡</span> React 19
+            <span>🐘</span> Laravel
           </div>
           <div class="float-badge float-badge-2">
-            <span>🚀</span> Next.js 15
+            <span>☁️</span> AWS
           </div>
           <div class="float-badge float-badge-3">
-            <span>🔧</span> Node.js
+            <span>🐳</span> Docker
           </div>
         </div>
       </div>
@@ -136,44 +156,91 @@
         <div class="about-avatar-wrap">
           <div class="about-avatar">
             <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="60" cy="60" r="60" fill="#1789FC"/>
-              <circle cx="60" cy="48" r="24" fill="#FBBF24" stroke="#000" stroke-width="2"/>
-              <path d="M18 110 Q20 80 60 78 Q100 76 102 110" fill="#0a0a0a" stroke="#000" stroke-width="2"/>
-              <!-- Face details -->
-              <circle cx="52" cy="45" r="3.5" fill="#000"/>
-              <circle cx="68" cy="45" r="3.5" fill="#000"/>
-              <path d="M50 58 Q60 66 70 58" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
-              <!-- Hair -->
-              <path d="M36 42 Q38 28 60 26 Q82 24 84 40" fill="#0a0a0a"/>
+              <circle cx="60" cy="60" r="60" fill="#1789FC" />
+              <circle cx="60" cy="48" r="24" fill="#FBBF24" stroke="#000" stroke-width="2" />
+              <path d="M18 110 Q20 80 60 78 Q100 76 102 110" fill="#0a0a0a" stroke="#000" stroke-width="2" />
+              <circle cx="52" cy="45" r="3.5" fill="#000" />
+              <circle cx="68" cy="45" r="3.5" fill="#000" />
+              <path d="M50 58 Q60 66 70 58" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" />
+              <path d="M36 42 Q38 28 60 26 Q82 24 84 40" fill="#0a0a0a" />
             </svg>
           </div>
-          <div class="about-avatar-label neo-tag">Khai PN</div>
+          <div class="about-avatar-label neo-tag">Phan Ngoc Khai</div>
+          <div class="about-location">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Da Nang, Viet Nam
+          </div>
         </div>
         <div class="about-content">
-          <h3 class="about-name">Nguyen Phan Khai</h3>
-          <p class="about-role">Full-Stack Developer 🚀</p>
+          <h3 class="about-name">Phan Ngoc Khai</h3>
+          <p class="about-role">PHP Developer · Full-Stack &amp; DevOps 🚀</p>
           <p class="about-bio">
-            I'm a passionate full-stack developer who loves building modern, performant web applications.
-            With <strong>3+ years of experience</strong>, I specialize in crafting seamless user experiences and
-            robust backend systems. I thrive on solving complex problems and delivering
-            products that make a real impact.
+            I'm a <strong>PHP Developer</strong> with hands-on experience in <strong>Laravel, WordPress, and
+              AWS</strong>,
+            seeking to apply backend skills and a modern DevOps mindset to build scalable web solutions.
           </p>
           <p class="about-bio">
-            When I'm not coding, you'll find me exploring new tech, contributing to open source,
-            or mentoring upcoming developers.
+            Eager to contribute to dynamic teams by leveraging proven abilities in <strong>system optimization, AI
+              integration,
+              and full-stack development</strong> to deliver high-quality software products. Currently a Software
+            Engineering student at
+            Vietnam-Korea University of ICT (2021–2026).
           </p>
+          <div class="about-tags">
+            <span class="about-tag">Laravel</span>
+            <span class="about-tag">WordPress</span>
+            <span class="about-tag">AWS</span>
+            <span class="about-tag">Docker</span>
+            <span class="about-tag">MySQL</span>
+            <span class="about-tag">OpenAI API</span>
+          </div>
+
           <div class="about-stats">
             <div class="stat-card">
-              <span class="stat-big">3+</span>
+              <span class="stat-big">2+</span>
               <span class="stat-desc">Years Coding</span>
             </div>
             <div class="stat-card">
-              <span class="stat-big">20+</span>
-              <span class="stat-desc">Projects Built</span>
+              <span class="stat-big">3+</span>
+              <span class="stat-desc">Real Projects</span>
             </div>
             <div class="stat-card">
-              <span class="stat-big">10+</span>
-              <span class="stat-desc">Happy Clients</span>
+              <span class="stat-big">705</span>
+              <span class="stat-desc">TOEIC Score</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience Timeline -->
+      <div class="experience-section">
+        <h3 class="exp-title">Experience</h3>
+        <div class="exp-timeline">
+          <div class="exp-item neo-card">
+            <div class="exp-icon">💼</div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="exp-company">Freelancer</span>
+                <span class="exp-date">09/2025 – Now</span>
+              </div>
+              <div class="exp-role">PHP Developer · Remote</div>
+              <p class="exp-desc">Building scalable web solutions independently, focusing on PHP/Laravel and AWS
+                deployments for global clients.</p>
+            </div>
+          </div>
+          <div class="exp-item neo-card">
+            <div class="exp-icon">🏢</div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="exp-company">DEHA Vietnam</span>
+                <span class="exp-date">05/2024 – 04/2025</span>
+              </div>
+              <div class="exp-role">PHP Developer · Hue, Viet Nam</div>
+              <p class="exp-desc">Developed and maintained Laravel &amp; WordPress applications. Optimized SQL queries,
+                refactored code for scalability, and collaborated in Agile/Scrum teams.</p>
             </div>
           </div>
         </div>
@@ -190,46 +257,65 @@
 
         <div class="skill-card neo-card skill-card-hover">
           <div class="skill-icon skill-icon-blue">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <!-- PHP icon -->
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 5.5C6.201 5.5 1.5 8.462 1.5 12c0 3.537 4.701 6.5 10.5 6.5S22.5 15.537 22.5 12c0-3.538-4.701-6.5-10.5-6.5zm-2.4 9.2H8.05l.45-2.4H7.2l-.45 2.4H5.25l1.2-6h1.5l-.45 2.4h1.35l.45-2.4h1.5l-1.2 6zm4.8-4.5c0 .825-.675 1.5-1.5 1.5H11.7l-.3 3h-1.5l1.2-6h2.1c.828 0 1.2.672 1.2 1.5zm4.5-.75h-.9l-.75 3.75H16.2l.75-3.75h-.9l.15-1.5h3l-.3 1.5z" />
+            </svg>
           </div>
-          <h3 class="skill-title">Frontend</h3>
+          <h3 class="skill-title">Backend</h3>
           <ul class="skill-list">
-            <li><span class="skill-dot"></span>React</li>
-            <li><span class="skill-dot"></span>Next.js</li>
-            <li><span class="skill-dot"></span>TypeScript</li>
-            <li><span class="skill-dot"></span>Tailwind CSS</li>
-            <li><span class="skill-dot"></span>Redux Toolkit</li>
+            <li><span class="skill-dot"></span>PHP (Laravel)</li>
+            <li><span class="skill-dot"></span>WordPress</li>
+            <li><span class="skill-dot"></span>RESTful API</li>
+            <li><span class="skill-dot"></span>OpenAI API</li>
+            <li><span class="skill-dot"></span>Cron Jobs / Artisan</li>
           </ul>
         </div>
 
         <div class="skill-card neo-card skill-card-hover">
           <div class="skill-icon skill-icon-dark">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
           </div>
-          <h3 class="skill-title">Backend</h3>
+          <h3 class="skill-title">Frontend</h3>
           <ul class="skill-list">
-            <li><span class="skill-dot"></span>Node.js</li>
-            <li><span class="skill-dot"></span>Supabase</li>
-            <li><span class="skill-dot"></span>PostgreSQL</li>
-            <li><span class="skill-dot"></span>REST APIs</li>
-            <li><span class="skill-dot"></span>GraphQL</li>
+            <li><span class="skill-dot"></span>Vue.js</li>
+            <li><span class="skill-dot"></span>Laravel Blade</li>
+            <li><span class="skill-dot"></span>HTML / CSS</li>
+            <li><span class="skill-dot"></span>JavaScript</li>
+            <li><span class="skill-dot"></span>SEO Optimization</li>
           </ul>
         </div>
 
         <div class="skill-card neo-card skill-card-hover">
           <div class="skill-icon skill-icon-yellow">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            <!-- Cloud/DevOps icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+            </svg>
           </div>
-          <h3 class="skill-title">Tools</h3>
+          <h3 class="skill-title">DevOps &amp; DB</h3>
           <ul class="skill-list">
-            <li><span class="skill-dot"></span>Git & GitHub</li>
+            <li><span class="skill-dot"></span>AWS (EC2, S3, RDS)</li>
             <li><span class="skill-dot"></span>Docker</li>
-            <li><span class="skill-dot"></span>Vercel</li>
-            <li><span class="skill-dot"></span>Figma</li>
-            <li><span class="skill-dot"></span>VS Code</li>
+            <li><span class="skill-dot"></span>GitHub Actions (CI/CD)</li>
+            <li><span class="skill-dot"></span>MySQL</li>
+            <li><span class="skill-dot"></span>Redis</li>
           </ul>
         </div>
 
+      </div>
+      <!-- Extra tags -->
+      <div class="skills-extra">
+        <span class="extra-tag">Git</span>
+        <span class="extra-tag">Agile / Scrum</span>
+        <span class="extra-tag">Technical Documentation</span>
+        <span class="extra-tag">TOEIC 705</span>
+        <span class="extra-tag">Linux / CLI</span>
+        <span class="extra-tag">Image Optimization</span>
       </div>
     </div>
   </section>
@@ -241,79 +327,164 @@
       <h2 class="section-title">Featured Projects</h2>
       <div class="projects-grid">
 
-        <!-- Project 1 -->
+        <!-- Project 1: Smart Tutor -->
         <article class="project-card neo-card">
           <div class="project-img-wrap">
-            <img src="images/project1.png" alt="TaskForge – Kanban Task Manager" class="project-img" loading="lazy" />
+            <img src="images/project1.png" alt="Smart Tutor – AI Tutor-Student Matching Platform" class="project-img"
+              loading="lazy" />
             <div class="project-overlay">
               <span class="project-number">#01</span>
             </div>
+            <div class="project-role-tag">Solo Project</div>
           </div>
           <div class="project-body">
-            <h3 class="project-title">TaskForge – Kanban Manager</h3>
-            <p class="project-desc">A real-time Kanban board app with drag-and-drop, team collaboration, and analytics dashboard. Built for productivity.</p>
+            <div class="project-date">10/2025 – 12/2025</div>
+            <h3 class="project-title">Smart Tutor – AI Matching Platform</h3>
+            <p class="project-desc">Laravel-based AI matching engine using GPT-4o ranking to connect students with
+              suitable tutors. Deployed on AWS with CI/CD pipeline.</p>
+            <div class="project-highlights">
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                AI matching with GPT-4o + database filtering
+              </div>
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                CI/CD via GitHub Actions, Redis caching
+              </div>
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                AWS EC2, RDS, S3 deployment
+              </div>
+            </div>
             <div class="project-tech">
-              <span class="tech-badge">React</span>
-              <span class="tech-badge">Supabase</span>
-              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">Laravel</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">AWS</span>
+              <span class="tech-badge">OpenAI API</span>
             </div>
           </div>
           <div class="project-footer">
             <a href="#" class="btn btn-primary btn-sm" id="demoBtn1">Live Demo</a>
             <a href="#" class="btn btn-outline btn-sm" id="githubBtn1">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
               GitHub
             </a>
           </div>
         </article>
 
-        <!-- Project 2 -->
+        <!-- Project 2: VinmecDR -->
         <article class="project-card neo-card">
           <div class="project-img-wrap">
-            <img src="images/project2.png" alt="ShopNow E-Commerce Platform" class="project-img" loading="lazy" />
+            <img src="images/project2.png" alt="VinmecDR – Medical Knowledge-Sharing Platform" class="project-img"
+              loading="lazy" />
             <div class="project-overlay">
               <span class="project-number">#02</span>
             </div>
+            <div class="project-role-tag">Team of 5</div>
           </div>
           <div class="project-body">
-            <h3 class="project-title">ShopNow – E-Commerce Platform</h3>
-            <p class="project-desc">Full-featured online store with product management, cart, payment gateway integration, and admin dashboard.</p>
+            <div class="project-date">01/2025 – 04/2025</div>
+            <h3 class="project-title">VinmecDR – Knowledge Platform for Doctors</h3>
+            <p class="project-desc">Professional WordPress-based platform for medical knowledge sharing. Upgraded core,
+              fixed legacy issues, and optimized SEO and performance for Vinmec Hospital.</p>
+            <div class="project-highlights">
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                WordPress core &amp; plugin security upgrade
+              </div>
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Advanced search &amp; filter features
+              </div>
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                SEO &amp; performance optimization
+              </div>
+            </div>
             <div class="project-tech">
-              <span class="tech-badge">Next.js</span>
-              <span class="tech-badge">PostgreSQL</span>
-              <span class="tech-badge">Stripe</span>
+              <span class="tech-badge">WordPress</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">Git</span>
             </div>
           </div>
           <div class="project-footer">
             <a href="#" class="btn btn-primary btn-sm" id="demoBtn2">Live Demo</a>
             <a href="#" class="btn btn-outline btn-sm" id="githubBtn2">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
               GitHub
             </a>
           </div>
         </article>
 
-        <!-- Project 3 -->
+        <!-- Project 3: Cobunka -->
         <article class="project-card neo-card">
           <div class="project-img-wrap">
-            <img src="images/project3.png" alt="ChatSphere – Real-Time Messenger" class="project-img" loading="lazy" />
+            <img src="images/project3.png" alt="Cobunka – Communication Platform for DEHA Vietnam" class="project-img"
+              loading="lazy" />
             <div class="project-overlay">
               <span class="project-number">#03</span>
             </div>
+            <div class="project-role-tag">Team of 5</div>
           </div>
           <div class="project-body">
-            <h3 class="project-title">ChatSphere – Real-Time Messenger</h3>
-            <p class="project-desc">WebSocket-powered chat app with rooms, direct messages, emoji support, and online presence indicators.</p>
+            <div class="project-date">05/2024 – 07/2024</div>
+            <h3 class="project-title">Cobunka – DEHA Vietnam Comms Platform</h3>
+            <p class="project-desc">Internal communication platform for DEHA Vietnam built with Laravel. Features HR API
+              sync, article approval workflow, and bulk image optimization with Intervention.</p>
+            <div class="project-highlights">
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                HR API integration &amp; cron job scheduling
+              </div>
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Image resize/compress with Laravel Intervention
+              </div>
+              <div class="highlight-item">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Refactored SQL queries for performance
+              </div>
+            </div>
             <div class="project-tech">
-              <span class="tech-badge">Node.js</span>
-              <span class="tech-badge">Socket.io</span>
-              <span class="tech-badge">React</span>
+              <span class="tech-badge">Laravel</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">Git</span>
             </div>
           </div>
           <div class="project-footer">
             <a href="#" class="btn btn-primary btn-sm" id="demoBtn3">Live Demo</a>
             <a href="#" class="btn btn-outline btn-sm" id="githubBtn3">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
               GitHub
             </a>
           </div>
@@ -328,60 +499,95 @@
     <div class="container">
       <div class="section-tag">Let's Talk</div>
       <h2 class="section-title">Get In Touch</h2>
-      <p class="contact-sub">Have a project in mind or just want to chat? Drop me a message and I'll get back to you within 24 hours.</p>
+      <p class="contact-sub">Have a project in mind or just want to chat? Drop me a message and I'll get back to you
+        within 24 hours.</p>
       <div class="contact-wrap">
         <div class="contact-info">
           <div class="contact-info-card neo-card">
             <div class="contact-info-item">
               <div class="contact-info-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
               </div>
               <div>
                 <span class="contact-info-label">Email</span>
-                <a href="mailto:khai@khaipn.dev" class="contact-info-val">khai@khaipn.dev</a>
+                <a href="mailto:khaipn.dev@gmail.com" class="contact-info-val">khaipn.dev@gmail.com</a>
               </div>
             </div>
             <div class="contact-info-item">
               <div class="contact-info-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L7.91 8.86A16 16 0 0 0 15.14 16.09l.96-.96a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-info-label">Phone</span>
+                <a href="tel:0392912348" class="contact-info-val">0392 912 348</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
               </div>
               <div>
                 <span class="contact-info-label">GitHub</span>
-                <a href="https://github.com/khaipn" target="_blank" rel="noopener" class="contact-info-val">@khaipn</a>
+                <a href="https://github.com/khaipn" target="_blank" rel="noopener"
+                  class="contact-info-val">github.com/khaipn</a>
               </div>
             </div>
             <div class="contact-info-item">
               <div class="contact-info-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
               </div>
               <div>
-                <span class="contact-info-label">LinkedIn</span>
-                <a href="https://linkedin.com/in/khaipn" target="_blank" rel="noopener" class="contact-info-val">/in/khaipn</a>
+                <span class="contact-info-label">Location</span>
+                <span class="contact-info-val">Da Nang, Viet Nam</span>
               </div>
             </div>
           </div>
         </div>
 
         <form class="contact-form neo-card" id="contactForm" novalidate>
+          <!-- Web3Forms: replace YOUR_ACCESS_KEY_HERE with your key from https://web3forms.com -->
+          <input type="hidden" name="access_key" value="6f1d8247-bc43-46df-81f3-d3788ad2e613" />
+          <input type="hidden" name="subject" value="New message from portfolio – KHAIPN" />
+          <input type="hidden" name="from_name" value="KHAIPN Portfolio" />
+          <input type="checkbox" name="botcheck" style="display:none;" />
+
           <div class="form-group">
             <label for="name" class="form-label">Your Name</label>
-            <input type="text" id="name" name="name" class="form-input" placeholder="Nguyen Van A" required autocomplete="name" />
+            <input type="text" id="name" name="name" class="form-input" placeholder="Nguyen Van A" required
+              autocomplete="name" />
             <span class="form-error" id="nameError"></span>
           </div>
           <div class="form-group">
             <label for="email" class="form-label">Email Address</label>
-            <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required autocomplete="email" />
+            <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required
+              autocomplete="email" />
             <span class="form-error" id="emailError"></span>
           </div>
           <div class="form-group">
             <label for="message" class="form-label">Message</label>
-            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+            <textarea id="message" name="message" class="form-input form-textarea"
+              placeholder="Tell me about your project..." rows="5" required></textarea>
             <span class="form-error" id="messageError"></span>
           </div>
           <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
             <span id="submitText">Send Message</span>
             <span id="submitLoader" class="btn-loader" style="display:none;">
-              <svg class="spin" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+              <svg class="spin" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5">
+                <path d="M21 12a9 9 0 1 1-6.219-8.56" />
+              </svg>
               Sending...
             </span>
           </button>
@@ -396,17 +602,28 @@
       <a href="#" class="footer-logo">KHAIPN</a>
       <p class="footer-tagline">Building the web, one commit at a time. 🚀</p>
       <div class="footer-socials">
-        <a href="https://github.com/khaipn" target="_blank" rel="noopener" class="social-btn" id="footerGithub" aria-label="GitHub">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        <a href="https://github.com/khaipn" target="_blank" rel="noopener" class="social-btn" id="footerGithub"
+          aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+          </svg>
         </a>
-        <a href="https://linkedin.com/in/khaipn" target="_blank" rel="noopener" class="social-btn" id="footerLinkedin" aria-label="LinkedIn">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <a href="https://linkedin.com/in/khaipn" target="_blank" rel="noopener" class="social-btn" id="footerLinkedin"
+          aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
         </a>
-        <a href="mailto:khai@khaipn.dev" class="social-btn" id="footerEmail" aria-label="Email">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:khaipn.dev@gmail.com" class="social-btn" id="footerEmail" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
         </a>
       </div>
-      <p class="footer-copy">© 2026 KHAIPN. All rights reserved.</p>
+      <p class="footer-copy">© 2026 Phan Ngoc Khai. All rights reserved.</p>
     </div>
   </footer>
 
@@ -422,9 +639,12 @@
 
   <!-- Scroll to top button -->
   <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
   </button>
 
   <script src="main.js"></script>
 </body>
+
 </html>

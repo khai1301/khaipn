@@ -181,19 +181,31 @@ document.addEventListener('DOMContentLoaded', () => {
     submitText.style.display = 'none';
     submitLoader.style.display = 'inline-flex';
 
-    // Simulate async submit (replace with actual API call)
-    await new Promise(resolve => setTimeout(resolve, 1800));
+    try {
+      // POST to Web3Forms API — access_key comes from the hidden input in the form
+      const formData = new FormData(form);
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+      const data = await response.json();
 
-    // Reset button
-    submitBtn.disabled = false;
-    submitText.style.display = 'inline';
-    submitLoader.style.display = 'none';
-
-    // Reset form
-    form.reset();
-
-    // Show success modal
-    openModal();
+      if (data.success) {
+        form.reset();
+        openModal();
+      } else {
+        // Show error inline
+        const errEl = document.getElementById('messageError');
+        errEl.textContent = data.message || 'Something went wrong. Please try again.';
+      }
+    } catch (err) {
+      const errEl = document.getElementById('messageError');
+      errEl.textContent = 'Network error. Please check your connection and try again.';
+    } finally {
+      submitBtn.disabled = false;
+      submitText.style.display = 'inline';
+      submitLoader.style.display = 'none';
+    }
   });
 
   /* ============ MODAL ============ */
